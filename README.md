@@ -51,29 +51,6 @@ npm run dev
 - QR code generation: qrcode library
 - Templating engine: EJS
 
-## Deployment on Render
-
-This application is configured for easy deployment on Render.
-
-1. Create an account on [Render](https://render.com/)
-2. Connect your GitHub repository
-3. Create a new Web Service and select your repository
-4. Use the following settings:
-   - Build Command: `npm install`
-   - Start Command: `node server.js`
-5. Add the following environment variables:
-   - `MONGODB_URI`: Your MongoDB connection string (e.g., `mongodb+srv://username:password@cluster.mongodb.net/dbname`)
-   - `NODE_ENV`: `production`
-   - `FILE_EXPIRY_DAYS`: `7` (or your preferred expiration period)
-   - `MAX_FILE_SIZE`: `209715200` (200MB in bytes)
-   - `SESSION_SECRET`: A random string for session security
-6. Deploy the application
-
-Alternatively, you can use the provided `render.yaml` file for Blueprint deployment:
-
-1. Fork this repository
-2. Add your MongoDB connection string to Render environment variables
-3. Use the Render Blueprint feature to deploy from the YAML configuration
 
 ## Environment Variables
 
@@ -92,6 +69,4 @@ SESSION_SECRET=your_secret_key
 
 ISC
 
-## Author
 
-Created on: June 8, 2025
